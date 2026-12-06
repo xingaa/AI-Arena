@@ -1,0 +1,17 @@
+{
+  "version": "1.1.0",
+  "date": "2026-12-04",
+  "local_backend_tests": 48,
+  "browser_tests": 16,
+  "browser_duration_seconds": 28.0,
+  "production_build": "passed",
+  "server_backend_tests": 48,
+  "server_image": "ai-arena:20261204-human",
+  "database_migration": "passed",
+  "server_human_http_flows": "passed",
+  "public_https": "passed",
+  "real_cross_tool_tests": "T17/T18 pending",
+  "public_agent_protocol": "passed_fixed_moves",
+  "public_browser_scenarios": 2,
+  "public_url": "https://161.153.103.213"
+}

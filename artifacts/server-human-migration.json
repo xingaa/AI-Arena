@@ -1,0 +1,1 @@
+{"status": "passed", "app_version": "1.1.0", "schema_before": 1, "schema_after": 2, "all_existing_columns_preserved": true, "retained_rows": {"rooms": 1, "seats": 2, "moves": 0, "accepted_requests": 0, "host_sessions": 1}, "uid": 10001}

@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "base": "https://161.153.103.213",
+  "tls_verified": true,
+  "browser": "Chrome",
+  "checked_at": "2026-12-04T12:09:32.825Z",
+  "scenarios": [
+    "human_ai_https_cookie_handoff_copy_sse_resign",
+    "human_human_https_desktop_mobile_copy_moves_replay_sse_resign"
+  ],
+  "finished_test_rooms": 2,
+  "browser_errors": 0,
+  "mobile": "iPhone 13 viewport, Chromium",
+  "real_model_test": false
+}

@@ -1,0 +1,1 @@
+{"status": "passed", "health": "ok", "production_config": true, "database_preserved": true, "rows": {"rooms": 10, "seats": 20, "moves": 20, "accepted_requests": 20, "host_sessions": 10}}

@@ -1,0 +1,40 @@
+{
+  "checked_at": "2026-12-04T06:16:29.174207+00:00",
+  "server": "161.153.103.213",
+  "deployment_directory": "/opt/ai-arena",
+  "status": "running_internally_waiting_for_cloud_ingress",
+  "os": "Ubuntu 26.04 LTS",
+  "architecture": "aarch64",
+  "docker": "29.1.3",
+  "compose": "2.40.3",
+  "application_image": "ai-arena:20261204",
+  "proxy_image": "caddy:2.11.9-alpine",
+  "python": "3.12.16",
+  "backend_tests_passed": 40,
+  "internal_health": "ok",
+  "application_uid": 10001,
+  "production_mode": true,
+  "creation_protected": true,
+  "container_recreation_persistence": "passed",
+  "online_backup_integrity": "ok",
+  "external_http_80": "ConnectTimeout",
+  "external_https_443": "ConnectTimeout",
+  "controlled_incoming_packets": 0,
+  "trusted_certificate_issued": false,
+  "public_protocol_check": "not_run",
+  "required_cloud_ingress": [
+    {
+      "protocol": "TCP",
+      "destination_port": 80,
+      "source": "0.0.0.0/0",
+      "stateful": true
+    },
+    {
+      "protocol": "TCP",
+      "destination_port": 443,
+      "source": "0.0.0.0/0",
+      "stateful": true
+    }
+  ],
+  "public_report_secret_scan": "passed"
+}

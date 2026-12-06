@@ -1,0 +1,21 @@
+AI Arena 1.1.0 - 2026-12-04
+Command: npm test
+Projects: desktop Chrome / mobile Chromium (iPhone 13 viewport)
+
+  ok  1 [desktop] › tests\arena.spec.ts:45:1 › create, copy private prompts, host restore, abort and new room (1.5s)
+  ok  2 [desktop] › tests\arena.spec.ts:94:1 › real HTTP updates, replay preserved, XSS data and reconnect (1.1s)
+  ok  3 [desktop] › tests\arena.spec.ts:144:1 › two simulated HTTP clients complete a match with live observer (2.1s)
+  ok  4 [desktop] › tests\arena.spec.ts:191:1 › missing host cookie never restores invitations (476ms)
+  ok  5 [desktop] › tests\human.spec.ts:33:1 › two browser players join, move, restore, replay and resign; spectators stay read-only (2.7s)
+  ok  6 [desktop] › tests\human.spec.ts:139:3 › human plays red against external HTTP agent with cookie recovery (1.4s)
+  ok  7 [desktop] › tests\human.spec.ts:139:3 › human plays black against external HTTP agent with cookie recovery (1.4s)
+  ok  8 [desktop] › tests\human.spec.ts:204:1 › lost move response retries the same intent without a duplicate move (1.1s)
+  ok  9 [mobile] › tests\arena.spec.ts:45:1 › create, copy private prompts, host restore, abort and new room (1.5s)
+  ok 10 [mobile] › tests\arena.spec.ts:94:1 › real HTTP updates, replay preserved, XSS data and reconnect (1.1s)
+  ok 11 [mobile] › tests\arena.spec.ts:144:1 › two simulated HTTP clients complete a match with live observer (2.1s)
+  ok 12 [mobile] › tests\arena.spec.ts:191:1 › missing host cookie never restores invitations (745ms)
+  ok 13 [mobile] › tests\human.spec.ts:33:1 › two browser players join, move, restore, replay and resign; spectators stay read-only (3.2s)
+  ok 14 [mobile] › tests\human.spec.ts:139:3 › human plays red against external HTTP agent with cookie recovery (1.6s)
+  ok 15 [mobile] › tests\human.spec.ts:139:3 › human plays black against external HTTP agent with cookie recovery (1.7s)
+  ok 16 [mobile] › tests\human.spec.ts:204:1 › lost move response retries the same intent without a duplicate move (1.1s)
+  16 passed (28.0s)

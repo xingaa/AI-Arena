@@ -1,0 +1,416 @@
+{
+  "protocol_version": "1",
+  "ruleset": "arena-xq-v1",
+  "room_id": "YT6UxAj7V4aYvXdKhHjHxw",
+  "mode": "mock",
+  "status": "finished",
+  "version": 42,
+  "ply": 40,
+  "turn": null,
+  "fen": "3ak1bnc/3nar3/4b4/p1p1pC3/6p1p/P5r2/R1P3PCP/3Rc4/5K3/1NBA1ABN1 w - - 10 21",
+  "initial_fen": "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/RNBAKABNR w - - 0 1",
+  "board_ascii": [
+    "...ak.bnc",
+    "...nar...",
+    "....b....",
+    "p.p.pC...",
+    "......p.p",
+    "P.....r..",
+    "R.P...PCP",
+    "...Rc....",
+    ".....K...",
+    ".NBA.ABN."
+  ],
+  "history": [
+    {
+      "ply": 1,
+      "side": "red",
+      "move": "h2d2",
+      "fen_after": "rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C1C5/9/RNBAKABNR b - - 1 1",
+      "comment": "模拟测试：确定性选择合法走法，不代表 AI 棋力。",
+      "elapsed_ms": 2123,
+      "created_at": "2026-12-03T12:16:14.227822Z"
+    },
+    {
+      "ply": 2,
+      "side": "black",
+      "move": "h7e7",
+      "fen_after": "rnbakabnr/9/1c2c4/p1p1p1p1p/9/9/P1P1P1P1P/1C1C5/9/RNBAKABNR w - - 2 2",
+      "comment": "模拟测试：确定性选择合法走法，不代表 AI 棋力。",
+      "elapsed_ms": 4097,
+      "created_at": "2026-12-03T12:16:18.324389Z"
+    },
+    {
+      "ply": 3,
+      "side": "red",
+      "move": "g0e2",
+      "fen_after": "rnbakabnr/9/1c2c4/p1p1p1p1p/9/9/P1P1P1P1P/1C1CB4/9/RNBAKA1NR b - - 3 2",
+      "comment": "模拟测试：确定性选择合法走法，不代表 AI 棋力。",
+      "elapsed_ms": 2130,
+      "created_at": "2026-12-03T12:16:20.454345Z"
+    },
+    {
+      "ply": 4,
+      "side": "black",
+      "move": "b7a7",
+      "fen_after": "rnbakabnr/9/c3c4/p1p1p1p1p/9/9/P1P1P1P1P/1C1CB4/9/RNBAKA1NR w - - 4 3",
+      "comment": "模拟测试：确定性选择合法走法，不代表 AI 棋力。",
+      "elapsed_ms": 2130,
+      "created_at": "2026-12-03T12:16:22.584471Z"
+    },
+    {
+      "ply": 5,
+      "side": "red",
+      "move": "b2b5",
+      "fen_after": "rnbakabnr/9/c3c4/p1p1p1p1p/1C7/9/P1P1P1P1P/3CB4/9/RNBAKA1NR b - - 5 3",
+      "comment": "模拟测试：确定性选择合法走法，不代表 AI 棋力。",
+      "elapsed_ms": 2138,
+      "created_at": "2026-12-03T12:16:24.722191Z"
+    },
+    {
+      "ply": 6,
+      "side": "black",
+      "move": "i9i8",
+      "fen_after": "rnbakabn1/8r/c3c4/p1p1p1p1p/1C7/9/P1P1P1P1P/3CB4/9/RNBAKA1NR w - - 6 4",
+      "comment": "模拟测试：确定性选择合法走法，不代表 AI 棋力。",
+      "elapsed_ms": 2125,
+      "created_at": "2026-12-03T12:16:26.846852Z"
+    },
+    {
+      "ply": 7,
+      "side": "red",
+      "move": "d2d5",
+      "fen_after": "rnbakabn1/8r/c3c4/p1p1p1p1p/1C1C5/9/P1P1P1P1P/4B4/9/RNBAKA1NR b - - 7 4",
+      "comment": "模拟测试：确定性选择合法走法，不代表 AI 棋力。",
+      "elapsed_ms": 2113,
+      "created_at": "2026-12-03T12:16:28.960115Z"
+    },
+    {
+      "ply": 8,
+      "side": "black",
+      "move": "a7c7",
+      "fen_after": "rnbakabn1/8r/2c1c4/p1p1p1p1p/1C1C5/9/P1P1P1P1P/4B4/9/RNBAKA1NR w - - 8 5",
+      "comment": "模拟测试：确定性选择合法走法，不代表 AI 棋力。",
+      "elapsed_ms": 2146,
+      "created_at": "2026-12-03T12:16:31.106066Z"
+    },
+    {
+      "ply": 9,
+      "side": "red",
+      "move": "d5h5",
+      "fen_after": "rnbakabn1/8r/2c1c4/p1p1p1p1p/1C5C1/9/P1P1P1P1P/4B4/9/RNBAKA1NR b - - 9 5",
+      "comment": "模拟测试：确定性选择合法走法，不代表 AI 棋力。",
+      "elapsed_ms": 2116,
+      "created_at": "2026-12-03T12:16:33.222016Z"
+    },
+    {
+      "ply": 10,
+      "side": "black",
+      "move": "e7e3",
+      "fen_after": "rnbakabn1/8r/2c6/p1p1p1p1p/1C5C1/9/P1P1c1P1P/4B4/9/RNBAKA1NR w - - 0 6",
+      "comment": "模拟测试：确定性选择合法走法，不代表 AI 棋力。",
+      "elapsed_ms": 2152,
+      "created_at": "2026-12-03T12:16:35.373897Z"
+    },
+    {
+      "ply": 11,
+      "side": "red",
+      "move": "e2g0",
+      "fen_after": "rnbakabn1/8r/2c6/p1p1p1p1p/1C5C1/9/P1P1c1P1P/9/9/RNBAKABNR b - - 1 6",
+      "comment": "模拟测试：确定性选择合法走法，不代表 AI 棋力。",
+      "elapsed_ms": 2131,
+      "created_at": "2026-12-03T12:16:37.504587Z"
+    },
+    {
+      "ply": 12,
+      "side": "black",
+      "move": "i6i5",
+      "fen_after": "rnbakabn1/8r/2c6/p1p1p1p2/1C5Cp/9/P1P1c1P1P/9/9/RNBAKABNR w - - 0 7",
+      "comment": "模拟测试：确定性选择合法走法，不代表 AI 棋力。",
+      "elapsed_ms": 2142,
+      "created_at": "2026-12-03T12:16:39.646253Z"
+    },
+    {
+      "ply": 13,
+      "side": "red",
+      "move": "a3a4",
+      "fen_after": "rnbakabn1/8r/2c6/p1p1p1p2/1C5Cp/P8/2P1c1P1P/9/9/RNBAKABNR b - - 0 7",
+      "comment": "模拟测试：确定性选择合法走法，不代表 AI 棋力。",
+      "elapsed_ms": 2133,
+      "created_at": "2026-12-03T12:16:41.778822Z"
+    },
+    {
+      "ply": 14,
+      "side": "black",
+      "move": "i8f8",
+      "fen_after": "rnbakabn1/5r3/2c6/p1p1p1p2/1C5Cp/P8/2P1c1P1P/9/9/RNBAKABNR w - - 1 8",
+      "comment": "模拟测试：确定性选择合法走法，不代表 AI 棋力。",
+      "elapsed_ms": 2139,
+      "created_at": "2026-12-03T12:16:43.917913Z"
+    },
+    {
+      "ply": 15,
+      "side": "red",
+      "move": "b5g5",
+      "fen_after": "rnbakabn1/5r3/2c6/p1p1p1p2/6CCp/P8/2P1c1P1P/9/9/RNBAKABNR b - - 2 8",
+      "comment": "模拟测试：确定性选择合法走法，不代表 AI 棋力。",
+      "elapsed_ms": 2125,
+      "created_at": "2026-12-03T12:16:46.042467Z"
+    },
+    {
+      "ply": 16,
+      "side": "black",
+      "move": "c7i7",
+      "fen_after": "rnbakabn1/5r3/8c/p1p1p1p2/6CCp/P8/2P1c1P1P/9/9/RNBAKABNR w - - 3 9",
+      "comment": "模拟测试：确定性选择合法走法，不代表 AI 棋力。",
+      "elapsed_ms": 2134,
+      "created_at": "2026-12-03T12:16:48.176420Z"
+    },
+    {
+      "ply": 17,
+      "side": "red",
+      "move": "h5h6",
+      "fen_after": "rnbakabn1/5r3/8c/p1p1p1pC1/6C1p/P8/2P1c1P1P/9/9/RNBAKABNR b - - 4 9",
+      "comment": "模拟测试：确定性选择合法走法，不代表 AI 棋力。",
+      "elapsed_ms": 2151,
+      "created_at": "2026-12-03T12:16:50.327555Z"
+    },
+    {
+      "ply": 18,
+      "side": "black",
+      "move": "a9a7",
+      "fen_after": "1nbakabn1/5r3/r7c/p1p1p1pC1/6C1p/P8/2P1c1P1P/9/9/RNBAKABNR w - - 5 10",
+      "comment": "模拟测试：确定性选择合法走法，不代表 AI 棋力。",
+      "elapsed_ms": 2149,
+      "created_at": "2026-12-03T12:16:52.476720Z"
+    },
+    {
+      "ply": 19,
+      "side": "red",
+      "move": "i0i2",
+      "fen_after": "1nbakabn1/5r3/r7c/p1p1p1pC1/6C1p/P8/2P1c1P1P/8R/9/RNBAKABN1 b - - 6 10",
+      "comment": "模拟测试：确定性选择合法走法，不代表 AI 棋力。",
+      "elapsed_ms": 2109,
+      "created_at": "2026-12-03T12:16:54.585970Z"
+    },
+    {
+      "ply": 20,
+      "side": "black",
+      "move": "a7b7",
+      "fen_after": "1nbakabn1/5r3/1r6c/p1p1p1pC1/6C1p/P8/2P1c1P1P/8R/9/RNBAKABN1 w - - 7 11",
+      "comment": "模拟测试：确定性选择合法走法，不代表 AI 棋力。",
+      "elapsed_ms": 2109,
+      "created_at": "2026-12-03T12:16:56.694606Z"
+    },
+    {
+      "ply": 21,
+      "side": "red",
+      "move": "g5d5",
+      "fen_after": "1nbakabn1/5r3/1r6c/p1p1p1pC1/3C4p/P8/2P1c1P1P/8R/9/RNBAKABN1 b - - 8 11",
+      "comment": "模拟测试：确定性选择合法走法，不代表 AI 棋力。",
+      "elapsed_ms": 2146,
+      "created_at": "2026-12-03T12:16:58.840131Z"
+    },
+    {
+      "ply": 22,
+      "side": "black",
+      "move": "c9e7",
+      "fen_after": "1n1akabn1/5r3/1r2b3c/p1p1p1pC1/3C4p/P8/2P1c1P1P/8R/9/RNBAKABN1 w - - 9 12",
+      "comment": "模拟测试：确定性选择合法走法，不代表 AI 棋力。",
+      "elapsed_ms": 2131,
+      "created_at": "2026-12-03T12:17:00.970911Z"
+    },
+    {
+      "ply": 23,
+      "side": "red",
+      "move": "i2c2",
+      "fen_after": "1n1akabn1/5r3/1r2b3c/p1p1p1pC1/3C4p/P8/2P1c1P1P/2R6/9/RNBAKABN1 b - - 10 12",
+      "comment": "模拟测试：确定性选择合法走法，不代表 AI 棋力。",
+      "elapsed_ms": 2143,
+      "created_at": "2026-12-03T12:17:03.113953Z"
+    },
+    {
+      "ply": 24,
+      "side": "black",
+      "move": "e3e2",
+      "fen_after": "1n1akabn1/5r3/1r2b3c/p1p1p1pC1/3C4p/P8/2P3P1P/2R1c4/9/RNBAKABN1 w - - 11 13",
+      "comment": "模拟测试：确定性选择合法走法，不代表 AI 棋力。",
+      "elapsed_ms": 2142,
+      "created_at": "2026-12-03T12:17:05.255551Z"
+    },
+    {
+      "ply": 25,
+      "side": "red",
+      "move": "d5c5",
+      "fen_after": "1n1akabn1/5r3/1r2b3c/p1p1p1pC1/2C5p/P8/2P3P1P/2R1c4/9/RNBAKABN1 b - - 12 13",
+      "comment": "模拟测试：确定性选择合法走法，不代表 AI 棋力。",
+      "elapsed_ms": 2115,
+      "created_at": "2026-12-03T12:17:07.370794Z"
+    },
+    {
+      "ply": 26,
+      "side": "black",
+      "move": "e2d2",
+      "fen_after": "1n1akabn1/5r3/1r2b3c/p1p1p1pC1/2C5p/P8/2P3P1P/2Rc5/9/RNBAKABN1 w - - 13 14",
+      "comment": "模拟测试：确定性选择合法走法，不代表 AI 棋力。",
+      "elapsed_ms": 2138,
+      "created_at": "2026-12-03T12:17:09.509171Z"
+    },
+    {
+      "ply": 27,
+      "side": "red",
+      "move": "e0e1",
+      "fen_after": "1n1akabn1/5r3/1r2b3c/p1p1p1pC1/2C5p/P8/2P3P1P/2Rc5/4K4/RNBA1ABN1 b - - 14 14",
+      "comment": "模拟测试：确定性选择合法走法，不代表 AI 棋力。",
+      "elapsed_ms": 2124,
+      "created_at": "2026-12-03T12:17:11.633626Z"
+    },
+    {
+      "ply": 28,
+      "side": "black",
+      "move": "b9d8",
+      "fen_after": "3akabn1/3n1r3/1r2b3c/p1p1p1pC1/2C5p/P8/2P3P1P/2Rc5/4K4/RNBA1ABN1 w - - 15 15",
+      "comment": "模拟测试：确定性选择合法走法，不代表 AI 棋力。",
+      "elapsed_ms": 2123,
+      "created_at": "2026-12-03T12:17:13.756239Z"
+    },
+    {
+      "ply": 29,
+      "side": "red",
+      "move": "c5h5",
+      "fen_after": "3akabn1/3n1r3/1r2b3c/p1p1p1pC1/7Cp/P8/2P3P1P/2Rc5/4K4/RNBA1ABN1 b - - 16 15",
+      "comment": "模拟测试：确定性选择合法走法，不代表 AI 棋力。",
+      "elapsed_ms": 2132,
+      "created_at": "2026-12-03T12:17:15.888457Z"
+    },
+    {
+      "ply": 30,
+      "side": "black",
+      "move": "g6g5",
+      "fen_after": "3akabn1/3n1r3/1r2b3c/p1p1p2C1/6pCp/P8/2P3P1P/2Rc5/4K4/RNBA1ABN1 w - - 0 16",
+      "comment": "模拟测试：确定性选择合法走法，不代表 AI 棋力。",
+      "elapsed_ms": 2104,
+      "created_at": "2026-12-03T12:17:17.992214Z"
+    },
+    {
+      "ply": 31,
+      "side": "red",
+      "move": "h5h3",
+      "fen_after": "3akabn1/3n1r3/1r2b3c/p1p1p2C1/6p1p/P8/2P3PCP/2Rc5/4K4/RNBA1ABN1 b - - 1 16",
+      "comment": "模拟测试：确定性选择合法走法，不代表 AI 棋力。",
+      "elapsed_ms": 2134,
+      "created_at": "2026-12-03T12:17:20.126529Z"
+    },
+    {
+      "ply": 32,
+      "side": "black",
+      "move": "d2e2",
+      "fen_after": "3akabn1/3n1r3/1r2b3c/p1p1p2C1/6p1p/P8/2P3PCP/2R1c4/4K4/RNBA1ABN1 w - - 2 17",
+      "comment": "模拟测试：确定性选择合法走法，不代表 AI 棋力。",
+      "elapsed_ms": 2092,
+      "created_at": "2026-12-03T12:17:22.218157Z"
+    },
+    {
+      "ply": 33,
+      "side": "red",
+      "move": "a0a3",
+      "fen_after": "3akabn1/3n1r3/1r2b3c/p1p1p2C1/6p1p/P8/R1P3PCP/2R1c4/4K4/1NBA1ABN1 b - - 3 17",
+      "comment": "模拟测试：确定性选择合法走法，不代表 AI 棋力。",
+      "elapsed_ms": 2141,
+      "created_at": "2026-12-03T12:17:24.358867Z"
+    },
+    {
+      "ply": 34,
+      "side": "black",
+      "move": "f9e8",
+      "fen_after": "3ak1bn1/3nar3/1r2b3c/p1p1p2C1/6p1p/P8/R1P3PCP/2R1c4/4K4/1NBA1ABN1 w - - 4 18",
+      "comment": "模拟测试：确定性选择合法走法，不代表 AI 棋力。",
+      "elapsed_ms": 2126,
+      "created_at": "2026-12-03T12:17:26.484496Z"
+    },
+    {
+      "ply": 35,
+      "side": "red",
+      "move": "h6f6",
+      "fen_after": "3ak1bn1/3nar3/1r2b3c/p1p1pC3/6p1p/P8/R1P3PCP/2R1c4/4K4/1NBA1ABN1 b - - 5 18",
+      "comment": "模拟测试：确定性选择合法走法，不代表 AI 棋力。",
+      "elapsed_ms": 2123,
+      "created_at": "2026-12-03T12:17:28.607643Z"
+    },
+    {
+      "ply": 36,
+      "side": "black",
+      "move": "b7b4",
+      "fen_after": "3ak1bn1/3nar3/4b3c/p1p1pC3/6p1p/Pr7/R1P3PCP/2R1c4/4K4/1NBA1ABN1 w - - 6 19",
+      "comment": "模拟测试：确定性选择合法走法，不代表 AI 棋力。",
+      "elapsed_ms": 2136,
+      "created_at": "2026-12-03T12:17:30.743238Z"
+    },
+    {
+      "ply": 37,
+      "side": "red",
+      "move": "c2d2",
+      "fen_after": "3ak1bn1/3nar3/4b3c/p1p1pC3/6p1p/Pr7/R1P3PCP/3Rc4/4K4/1NBA1ABN1 b - - 7 19",
+      "comment": "模拟测试：确定性选择合法走法，不代表 AI 棋力。",
+      "elapsed_ms": 2119,
+      "created_at": "2026-12-03T12:17:32.862359Z"
+    },
+    {
+      "ply": 38,
+      "side": "black",
+      "move": "i7i9",
+      "fen_after": "3ak1bnc/3nar3/4b4/p1p1pC3/6p1p/Pr7/R1P3PCP/3Rc4/4K4/1NBA1ABN1 w - - 8 20",
+      "comment": "模拟测试：确定性选择合法走法，不代表 AI 棋力。",
+      "elapsed_ms": 2135,
+      "created_at": "2026-12-03T12:17:34.996983Z"
+    },
+    {
+      "ply": 39,
+      "side": "red",
+      "move": "e1f1",
+      "fen_after": "3ak1bnc/3nar3/4b4/p1p1pC3/6p1p/Pr7/R1P3PCP/3Rc4/5K3/1NBA1ABN1 b - - 9 20",
+      "comment": "模拟测试：确定性选择合法走法，不代表 AI 棋力。",
+      "elapsed_ms": 2151,
+      "created_at": "2026-12-03T12:17:37.147822Z"
+    },
+    {
+      "ply": 40,
+      "side": "black",
+      "move": "b4g4",
+      "fen_after": "3ak1bnc/3nar3/4b4/p1p1pC3/6p1p/P5r2/R1P3PCP/3Rc4/5K3/1NBA1ABN1 w - - 10 21",
+      "comment": "模拟测试：确定性选择合法走法，不代表 AI 棋力。",
+      "elapsed_ms": 2133,
+      "created_at": "2026-12-03T12:17:39.280363Z"
+    }
+  ],
+  "in_check": false,
+  "turn_seconds": 180,
+  "max_ply": 40,
+  "server_time": "2026-12-03T12:17:41.351073Z",
+  "deadline_at": null,
+  "join_deadline_at": "2026-12-03T12:46:07.765379Z",
+  "created_at": "2026-12-03T12:16:07.765379Z",
+  "result": {
+    "winner": null,
+    "outcome": "draw",
+    "reason": "max_ply",
+    "finished_at": "2026-12-03T12:17:39.281777Z",
+    "final_ply": 40
+  },
+  "players": {
+    "black": {
+      "display_name": "模拟棋手 · HTTP",
+      "agent_type": "mock",
+      "model_label": "deterministic-v1",
+      "joined": true,
+      "last_seen": "2026-12-03T12:17:39.278317Z"
+    },
+    "red": {
+      "display_name": "模拟棋手 · HTTP",
+      "agent_type": "mock",
+      "model_label": "deterministic-v1",
+      "joined": true,
+      "last_seen": "2026-12-03T12:17:39.293533Z"
+    }
+  }
+}

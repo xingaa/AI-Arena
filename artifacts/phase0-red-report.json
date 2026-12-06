@@ -1,0 +1,66 @@
+{
+  "test": "PRD phase 0 independent real agent short-game connectivity",
+  "room_id": "cKcX3YAINiZYTjvAyHWprg",
+  "base_url": "http://localhost:8000",
+  "agent": "Codex independent red subagent",
+  "available_cli_version": "codex-cli 0.173.0-alpha.4.1 (reported by local executable; game was played by Codex desktop subagent)",
+  "account_environment": "Same Codex account; separate model task; local Windows HTTP tools",
+  "opponent": "Separate Codex black subagent; not Claude Code",
+  "model_label": "independent-subagent; exact hosted model identifier not independently inspected",
+  "mode": "real",
+  "turn_seconds": 600,
+  "max_ply": 4,
+  "selection_method": "The red language-model agent chose moves directly after reading server state and complete legal_moves; Python used only for HTTP and evidence persistence. No chooser script, chess engine, opening database or model-provider API.",
+  "red_moves": [
+    {
+      "move": "b2e2",
+      "accepted_ply": 1,
+      "accepted_version": 3
+    },
+    {
+      "move": "h0g2",
+      "accepted_ply": 3,
+      "accepted_version": 5
+    }
+  ],
+  "protocol_actions": [
+    "GET /agent/v1",
+    "POST join",
+    "GET wait",
+    "POST move",
+    "GET wait",
+    "POST join (resume)",
+    "POST move",
+    "GET wait",
+    "GET state"
+  ],
+  "wait_observations": {
+    "handoff_elapsed_seconds": 11.131,
+    "unchanged_wait_elapsed_seconds": 22.103,
+    "note": "Client wall times include localhost connection overhead. The unchanged long-poll requested 20 seconds and returned HTTP 200 with unchanged version."
+  },
+  "resume": {
+    "passed": true,
+    "version_unchanged": true,
+    "deadline_unchanged": true,
+    "original_identity_preserved": true,
+    "method": "Fresh HTTP process reusing own token, repeated join before second red move; no platform process restart."
+  },
+  "human_intervention_after_invitation": 0,
+  "extra_network_approval_prompts": 0,
+  "status": "passed_short_test",
+  "result": {
+    "winner": null,
+    "outcome": "draw",
+    "reason": "max_ply",
+    "finished_at": "2026-12-03T12:17:03.127666Z",
+    "final_ply": 4
+  },
+  "requests_stopped_after_terminal": true,
+  "limitations": [
+    "Two Codex subagents, not Codex + Claude Code.",
+    "Four-ply developer short game, not the default 120-ply full acceptance game.",
+    "Localhost only; no public HTTPS or cloud Agent access tested.",
+    "Task crash or provider-account exhaustion was not simulated."
+  ]
+}

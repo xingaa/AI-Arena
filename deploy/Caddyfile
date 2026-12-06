@@ -1,0 +1,10 @@
+{$ARENA_DOMAIN} {
+    encode gzip zstd
+    header Strict-Transport-Security "max-age=31536000"
+    # No access log: request URLs must never become an invitation leak channel.
+    reverse_proxy arena:8000 {
+        flush_interval -1
+        # Caddy overwrites incoming forwarding headers with the actual client IP.
+        header_up X-Forwarded-For {remote_host}
+    }
+}

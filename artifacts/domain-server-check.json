@@ -1,0 +1,1 @@
+{"status": "passed", "checked_at": "2026-12-05T06:03:54.703136+00:00", "public_base_url": "https://arena.1gexingren.com", "database_integrity": "ok", "schema": 2, "rooms_by_status": {"aborted": 4, "finished": 6}, "accepted_moves": 20, "backup_directory": "/home/ubuntu/ai-arena-backups/20261205T055819Z-domain"}

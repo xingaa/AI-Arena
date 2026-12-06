@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "base": "https://arena.1gexingren.com",
+  "tls_verified": true,
+  "browser": "Chrome",
+  "checked_at": "2026-12-05T15:42:27.449Z",
+  "scenarios": [
+    "human_ai_https_cookie_handoff_copy_sse_resign",
+    "human_human_https_desktop_mobile_copy_moves_replay_sse_resign"
+  ],
+  "finished_test_rooms": 2,
+  "browser_errors": 0,
+  "legacy_invite_redirect": true,
+  "mobile": "iPhone 13 viewport, Chromium",
+  "real_model_test": false
+}

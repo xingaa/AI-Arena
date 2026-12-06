@@ -1,0 +1,26 @@
+{
+    # Keep HTTPS working for earlier IP links, whose clients may omit SNI.
+    default_sni {$ARENA_LEGACY_IP}
+}
+
+{$ARENA_DOMAIN} {
+    encode gzip zstd
+    header Strict-Transport-Security "max-age=31536000"
+    # No access log: private invitation URLs must not be logged.
+    reverse_proxy arena:8000 {
+        flush_interval -1
+        header_up X-Forwarded-For {remote_host}
+    }
+}
+
+{$ARENA_LEGACY_IP} {
+    tls {
+        issuer acme {
+            dir https://acme-v02.api.letsencrypt.org/directory
+            profile shortlived
+        }
+    }
+    header Strict-Transport-Security "max-age=31536000"
+    # 308 retains the method; URI retains paths and query strings.
+    redir https://{$ARENA_DOMAIN}{uri} 308
+}

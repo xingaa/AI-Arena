@@ -1,0 +1,73 @@
+[
+  {
+    "Name": "1gexingren.com",
+    "Records": [
+      {
+        "Name": "1gexingren.com",
+        "Type": 1,
+        "IPAddress": "23.95.78.182",
+        "NameHost": null,
+        "TTL": 1
+      }
+    ]
+  },
+  {
+    "Name": "www.1gexingren.com",
+    "Records": [
+      {
+        "Name": "www.1gexingren.com",
+        "Type": 5,
+        "IPAddress": null,
+        "NameHost": "1gexingren.com",
+        "TTL": 1
+      },
+      {
+        "Name": "1gexingren.com",
+        "Type": 1,
+        "IPAddress": "23.95.78.182",
+        "NameHost": null,
+        "TTL": 1
+      }
+    ]
+  },
+  {
+    "Name": "arena.1gexingren.com",
+    "Error": "arena.1gexingren.com : DNS 名称不存在。"
+  },
+  {
+    "Name": "forge20.1gexingren.com",
+    "Records": [
+      {
+        "Name": "forge20.1gexingren.com",
+        "Type": 1,
+        "IPAddress": "23.95.78.182",
+        "NameHost": null,
+        "TTL": 300
+      }
+    ]
+  },
+  {
+    "Name": "grok.1gexingren.com",
+    "Records": [
+      {
+        "Name": "grok.1gexingren.com",
+        "Type": 1,
+        "IPAddress": "23.95.78.182",
+        "NameHost": null,
+        "TTL": 300
+      }
+    ]
+  },
+  {
+    "Name": "agent.1gexingren.com",
+    "Records": [
+      {
+        "Name": "agent.1gexingren.com",
+        "Type": 1,
+        "IPAddress": "23.95.78.182",
+        "NameHost": null,
+        "TTL": 300
+      }
+    ]
+  }
+]

@@ -1,0 +1,94 @@
+{
+  "test": "phase0-two-independent-Codex-agents",
+  "side": "black",
+  "agent": "Codex child agent",
+  "model_label": "unknown",
+  "environment": "same account, local HTTP tools",
+  "not_tested": [
+    "Claude Code",
+    "WorkBuddy",
+    "public HTTPS",
+    "full 120-ply game"
+  ],
+  "room_id": "cKcX3YAINiZYTjvAyHWprg",
+  "events": [
+    {
+      "action": "GET protocol",
+      "ok": true
+    },
+    {
+      "action": "POST join",
+      "status": "running",
+      "version": 2,
+      "elapsed_ms": 2108
+    },
+    {
+      "action": "GET wait",
+      "after_version": 2,
+      "returned_version": 3,
+      "your_turn": true,
+      "elapsed_ms": 20503
+    },
+    {
+      "action": "POST join resume using original token",
+      "ok": true,
+      "version": 3,
+      "identity_preserved": true,
+      "deadline_preserved": true
+    },
+    {
+      "action": "POST move",
+      "accepted": true,
+      "accepted_ply": 2,
+      "elapsed_ms": 2097
+    },
+    {
+      "action": "GET wait",
+      "after_version": 4,
+      "returned_version": 4,
+      "your_turn": false,
+      "elapsed_ms": 22141
+    },
+    {
+      "action": "GET wait",
+      "after_version": 4,
+      "returned_version": 5,
+      "your_turn": true,
+      "elapsed_ms": 2136
+    },
+    {
+      "action": "POST move",
+      "accepted": true,
+      "accepted_ply": 4,
+      "elapsed_ms": 2089
+    }
+  ],
+  "moves": [
+    {
+      "move": "b9c7",
+      "expected_version": 3,
+      "accepted_ply": 2,
+      "accepted_version": 4
+    },
+    {
+      "move": "h9g7",
+      "expected_version": 5,
+      "accepted_ply": 4,
+      "accepted_version": 6
+    }
+  ],
+  "human_per_move_interventions": 0,
+  "selection": "independent LLM analysis; HTTP command transport only; no engine, selection script or vendor model API",
+  "result": {
+    "winner": null,
+    "outcome": "draw",
+    "reason": "max_ply",
+    "finished_at": "2026-12-03T12:17:03.127666Z",
+    "final_ply": 4
+  },
+  "final_version": 6,
+  "finished": true,
+  "requests_stopped_at_terminal": true,
+  "server_final_time": "2026-12-03T12:17:03.127866Z",
+  "codex_cli_version": "codex-cli 0.173.0-alpha.4.1"
+}

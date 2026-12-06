@@ -1,0 +1,40 @@
+{
+  "base": "https://161.153.103.213",
+  "checked_at": "2026-12-04T12:06:18.722455+00:00",
+  "kind": "fixed_protocol_check_not_ai_match",
+  "tls_verified": true,
+  "status": "passed",
+  "room_id": "ht_DB0f1gVbLmLoJ_Th2sQ",
+  "plies": 4,
+  "terminal_status": "aborted",
+  "sse_versions": [
+    0,
+    0,
+    1,
+    2,
+    2,
+    3,
+    3,
+    4,
+    4,
+    5,
+    5,
+    6,
+    6,
+    6,
+    7
+  ],
+  "checks": [
+    "https_health_assets_protocol",
+    "production_creation_guard",
+    "secure_cookie_csrf",
+    "two_seat_join",
+    "illegal_move_rejected",
+    "wait_turn_handoff",
+    "idempotent_moves",
+    "sse_stream",
+    "host_access_isolation",
+    "abort",
+    "sanitized_export"
+  ]
+}

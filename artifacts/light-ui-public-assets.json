@@ -1,0 +1,26 @@
+{
+  "status": "passed",
+  "base": "https://arena.1gexingren.com",
+  "release": "light-ui-20261205T153359Z",
+  "checked_at": "2026-12-05T15:42:08.165101+00:00",
+  "tls_verified": true,
+  "health": "ok",
+  "assets_match_local_build": true,
+  "assets": [
+    {
+      "path": "/assets/index-DFo_wqX7.js",
+      "sha256": "2db57f23af0cab8c7e89e640b6423eb4998bc26c0cbde9dbcffc81707b9fd41e",
+      "bytes": 220800
+    },
+    {
+      "path": "/assets/index-DorJSRlB.css",
+      "sha256": "bb9d9e5416d74963ce69a402a8a5a3816666e45841860da99887692b250e9fbb",
+      "bytes": 16622
+    },
+    {
+      "path": "/",
+      "sha256": "7c9bcdbada686a06b65293c0bb75f4767af6efec304255858dee8592b2ea5cd9",
+      "bytes": 626
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "scope": "local Windows host, not a constrained 1\u20132 vCPU deployment",
+  "games": [
+    {
+      "room_id": "oCBaNy7Yb-vVu_--M8LByw",
+      "ply": 40,
+      "result": {
+        "winner": null,
+        "outcome": "draw",
+        "reason": "max_ply",
+        "finished_at": "2026-12-04T00:57:41.144896Z",
+        "final_ply": 40
+      }
+    },
+    {
+      "room_id": "4yZfyxqLENurVUG2Bnsy1Q",
+      "ply": 40,
+      "result": {
+        "winner": null,
+        "outcome": "draw",
+        "reason": "max_ply",
+        "finished_at": "2026-12-04T00:57:41.062452Z",
+        "final_ply": 40
+      }
+    },
+    {
+      "room_id": "ysxO_UHhrpKuXjGucTv4CQ",
+      "ply": 40,
+      "result": {
+        "winner": null,
+        "outcome": "draw",
+        "reason": "max_ply",
+        "finished_at": "2026-12-04T00:57:41.176233Z",
+        "final_ply": 40
+      }
+    },
+    {
+      "room_id": "4am7j--LlPs6i7sfHPt2VA",
+      "ply": 40,
+      "result": {
+        "winner": null,
+        "outcome": "draw",
+        "reason": "max_ply",
+        "finished_at": "2026-12-04T00:57:41.213821Z",
+        "final_ply": 40
+      }
+    },
+    {
+      "room_id": "skUqxEUVwuQvKIv8vyCyZQ",
+      "ply": 40,
+      "result": {
+        "winner": null,
+        "outcome": "draw",
+        "reason": "max_ply",
+        "finished_at": "2026-12-04T00:57:41.203111Z",
+        "final_ply": 40
+      }
+    }
+  ],
+  "observers": 50,
+  "sse_events_per_observer_min": 43,
+  "http_samples": 400,
+  "http_p95_ms": 76.12,
+  "sse_delivery_samples": 2000,
+  "sse_p95_ms": 92.36,
+  "target_http_p95_ms": 500,
+  "target_sse_p95_ms": 2000,
+  "passed_local_targets": true
+}

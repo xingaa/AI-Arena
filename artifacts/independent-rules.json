@@ -1,0 +1,62 @@
+{
+  "passed": true,
+  "oracle": "windshadow233/python-chinese-chess",
+  "commit": "543d3d11b0cf49f298429957ee66113a5e4ba1b0",
+  "scope": "Rule checks only; no engine, move selection, or external API; isolated test-only installation.",
+  "records": [
+    {
+      "record": "artifacts/phase0-real-game.json",
+      "accepted_plies": 4,
+      "legal_sets_equal": true,
+      "all_fens_equal": true
+    },
+    {
+      "record": "artifacts/mock-game-40.json",
+      "accepted_plies": 40,
+      "legal_sets_equal": true,
+      "all_fens_equal": true
+    },
+    {
+      "record": "artifacts/phase0-mock.json",
+      "accepted_plies": 4,
+      "legal_sets_equal": true,
+      "all_fens_equal": true
+    },
+    {
+      "record": "artifacts/mock-game-120.json",
+      "accepted_plies": 120,
+      "legal_sets_equal": true,
+      "all_fens_equal": true
+    },
+    {
+      "record": "artifacts/load-game-1.json",
+      "accepted_plies": 40,
+      "legal_sets_equal": true,
+      "all_fens_equal": true
+    },
+    {
+      "record": "artifacts/load-game-2.json",
+      "accepted_plies": 40,
+      "legal_sets_equal": true,
+      "all_fens_equal": true
+    },
+    {
+      "record": "artifacts/load-game-3.json",
+      "accepted_plies": 40,
+      "legal_sets_equal": true,
+      "all_fens_equal": true
+    },
+    {
+      "record": "artifacts/load-game-4.json",
+      "accepted_plies": 40,
+      "legal_sets_equal": true,
+      "all_fens_equal": true
+    },
+    {
+      "record": "artifacts/load-game-5.json",
+      "accepted_plies": 40,
+      "legal_sets_equal": true,
+      "all_fens_equal": true
+    }
+  ]
+}

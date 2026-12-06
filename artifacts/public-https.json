@@ -1,0 +1,42 @@
+{
+  "status": "passed",
+  "checked_at": "2026-12-04T12:05:47.673397+00:00",
+  "url": "https://161.153.103.213",
+  "tls_verified": true,
+  "tls_version": "TLSv1.3",
+  "subject": [],
+  "issuer": [
+    [
+      [
+        "countryName",
+        "US"
+      ]
+    ],
+    [
+      [
+        "organizationName",
+        "Let's Encrypt"
+      ]
+    ],
+    [
+      [
+        "commonName",
+        "YE2"
+      ]
+    ]
+  ],
+  "subject_alt_name": [
+    [
+      "IP Address",
+      "161.153.103.213"
+    ]
+  ],
+  "not_before": "Dec  4 11:06:33 2026 GMT",
+  "not_after": "Dec 11 03:06:32 2026 GMT",
+  "health": {
+    "status": "ok"
+  },
+  "app_version": "1.1.0",
+  "http_redirect_status": 308,
+  "hsts": "max-age=31536000"
+}

@@ -1,0 +1,25 @@
+{
+  "test": "abrupt server process kill after committed move",
+  "passed": true,
+  "preserved": [
+    "fen",
+    "history",
+    "deadline_at",
+    "version",
+    "ply",
+    "turn",
+    "seat identity",
+    "host cookie",
+    "derived invitation"
+  ],
+  "idempotent_replay_ply": 1,
+  "final_ply": 4,
+  "result": {
+    "winner": null,
+    "outcome": "draw",
+    "reason": "max_ply",
+    "finished_at": "2026-12-04T00:51:21.694321Z",
+    "final_ply": 4
+  },
+  "limitation": "Does not simulate hardware power loss or kill inside an in-flight SQLite commit."
+}

@@ -1,0 +1,43 @@
+{
+  "status": "passed",
+  "checked_at": "2026-12-05T05:59:35.593914+00:00",
+  "base": "https://arena.1gexingren.com",
+  "tls_verified": true,
+  "resolved_ipv4": "161.153.103.213",
+  "certificate": {
+    "tls_version": "TLSv1.3",
+    "issuer": {
+      "countryName": "US",
+      "organizationName": "Let's Encrypt",
+      "commonName": "YE1"
+    },
+    "subject_alt_names": [
+      [
+        "DNS",
+        "arena.1gexingren.com"
+      ]
+    ],
+    "not_before": "Dec  5 04:59:59 2026 GMT",
+    "not_after": "Mar  5 04:59:58 2027 GMT"
+  },
+  "redirects": [
+    {
+      "source": "http://arena.1gexingren.com/healthz",
+      "target": "https://arena.1gexingren.com/healthz",
+      "status": 308
+    },
+    {
+      "source": "https://161.153.103.213/room/domain-check?probe=1",
+      "target": "https://arena.1gexingren.com/room/domain-check?probe=1",
+      "status": 308
+    },
+    {
+      "source": "http://161.153.103.213/healthz",
+      "target": "https://161.153.103.213/healthz",
+      "status": 308
+    }
+  ],
+  "personal_site_http_status": 200,
+  "personal_site_still_at": "23.95.78.182",
+  "hsts": "max-age=31536000"
+}

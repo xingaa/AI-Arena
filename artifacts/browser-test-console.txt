@@ -1,0 +1,410 @@
+
+> ai-arena@1.0.0 test
+> playwright test
+
+[WebServer] INFO:     Started server process [1900]
+[WebServer] INFO:     Waiting for application startup.
+[WebServer] INFO:     Application startup complete.
+[WebServer] INFO:     Uvicorn running on http://127.0.0.1:8010 (Press CTRL+C to quit)
+[WebServer] {"route": "/healthz", "method": "GET", "room_id": null, "status": 200, "elapsed_ms": 2}
+
+Running 8 tests using 1 worker
+
+(node:8340) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:8340) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] {"route": "/", "method": "GET", "room_id": null, "status": 200, "elapsed_ms": 32}
+[WebServer] {"route": "unmatched", "method": "GET", "room_id": null, "status": 200, "elapsed_ms": 1}
+[WebServer] {"route": "unmatched", "method": "GET", "room_id": null, "status": 200, "elapsed_ms": 2}
+[WebServer] {"route": "/api/v1/config", "method": "GET", "room_id": null, "status": 200, "elapsed_ms": 0}
+[WebServer] {"route": "unmatched", "method": "GET", "room_id": null, "status": 404, "elapsed_ms": 0}
+[WebServer] {"route": "/api/v1/rooms", "method": "POST", "room_id": null, "status": 201, "elapsed_ms": 8}
+[WebServer] {"route": "/host/{room_id}", "method": "GET", "room_id": "QhldAej08UrLvZa3wARaTQ", "status": 200, "elapsed_ms": 1}
+[WebServer] {"route": "unmatched", "method": "GET", "room_id": null, "status": 200, "elapsed_ms": 1}
+[WebServer] {"route": "unmatched", "method": "GET", "room_id": null, "status": 200, "elapsed_ms": 1}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/public", "method": "GET", "room_id": "QhldAej08UrLvZa3wARaTQ", "status": 200, "elapsed_ms": 3}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/events", "method": "GET", "room_id": "QhldAej08UrLvZa3wARaTQ", "status": 200, "elapsed_ms": 3}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/public", "method": "GET", "room_id": "QhldAej08UrLvZa3wARaTQ", "status": 200, "elapsed_ms": 6}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/host", "method": "GET", "room_id": "QhldAej08UrLvZa3wARaTQ", "status": 200, "elapsed_ms": 12}
+[WebServer] {"route": "/host/{room_id}", "method": "GET", "room_id": "QhldAej08UrLvZa3wARaTQ", "status": 200, "elapsed_ms": 0}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/public", "method": "GET", "room_id": "QhldAej08UrLvZa3wARaTQ", "status": 200, "elapsed_ms": 2}
+[WebServer] {"route": "unmatched", "method": "GET", "room_id": null, "status": 200, "elapsed_ms": 2}
+[WebServer] {"route": "unmatched", "method": "GET", "room_id": null, "status": 200, "elapsed_ms": 1}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/public", "method": "GET", "room_id": "QhldAej08UrLvZa3wARaTQ", "status": 200, "elapsed_ms": 2}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/events", "method": "GET", "room_id": "QhldAej08UrLvZa3wARaTQ", "status": 200, "elapsed_ms": 7}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/host", "method": "GET", "room_id": "QhldAej08UrLvZa3wARaTQ", "status": 200, "elapsed_ms": 11}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/public", "method": "GET", "room_id": "QhldAej08UrLvZa3wARaTQ", "status": 200, "elapsed_ms": 2}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/abort", "method": "POST", "room_id": "QhldAej08UrLvZa3wARaTQ", "status": 200, "elapsed_ms": 6}
+[WebServer] {"route": "/api/v1/rooms", "method": "POST", "room_id": null, "status": 201, "elapsed_ms": 7}
+[WebServer] {"route": "/host/{room_id}", "method": "GET", "room_id": "jII4zRjG7RRIdA3cqv8vlg", "status": 200, "elapsed_ms": 0}
+[WebServer] {"route": "unmatched", "method": "GET", "room_id": null, "status": 200, "elapsed_ms": 1}
+[WebServer] {"route": "unmatched", "method": "GET", "room_id": null, "status": 200, "elapsed_ms": 1}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/public", "method": "GET", "room_id": "jII4zRjG7RRIdA3cqv8vlg", "status": 200, "elapsed_ms": 5}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/events", "method": "GET", "room_id": "jII4zRjG7RRIdA3cqv8vlg", "status": 200, "elapsed_ms": 18}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/host", "method": "GET", "room_id": "jII4zRjG7RRIdA3cqv8vlg", "status": 200, "elapsed_ms": 19}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/public", "method": "GET", "room_id": "jII4zRjG7RRIdA3cqv8vlg", "status": 200, "elapsed_ms": 15}
+  ok 1 [desktop] › tests\arena.spec.ts:45:1 › create, copy private prompts, host restore, abort and new room (1.4s)
+[WebServer] {"route": "/api/v1/rooms", "method": "POST", "room_id": null, "status": 201, "elapsed_ms": 6}
+[WebServer] {"route": "/room/{room_id}", "method": "GET", "room_id": "5FCnv7ii9uRQ6HmMt4t9Yw", "status": 200, "elapsed_ms": 1}
+[WebServer] {"route": "unmatched", "method": "GET", "room_id": null, "status": 200, "elapsed_ms": 1}
+[WebServer] {"route": "unmatched", "method": "GET", "room_id": null, "status": 200, "elapsed_ms": 1}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/public", "method": "GET", "room_id": "5FCnv7ii9uRQ6HmMt4t9Yw", "status": 200, "elapsed_ms": 2}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/events", "method": "GET", "room_id": "5FCnv7ii9uRQ6HmMt4t9Yw", "status": 200, "elapsed_ms": 2}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/public", "method": "GET", "room_id": "5FCnv7ii9uRQ6HmMt4t9Yw", "status": 200, "elapsed_ms": 2}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/join", "method": "POST", "room_id": "5FCnv7ii9uRQ6HmMt4t9Yw", "status": 200, "elapsed_ms": 8}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/join", "method": "POST", "room_id": "5FCnv7ii9uRQ6HmMt4t9Yw", "status": 200, "elapsed_ms": 6}
+[WebServer] {"room_id": "5FCnv7ii9uRQ6HmMt4t9Yw", "request_id": "f06575cc-e387-4b5a-bb7d-651a275be954", "role": "red", "accepted_ply": 1, "version": 3, "status": "running"}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/move", "method": "POST", "room_id": "5FCnv7ii9uRQ6HmMt4t9Yw", "status": 200, "elapsed_ms": 9}
+[WebServer] {"room_id": "5FCnv7ii9uRQ6HmMt4t9Yw", "request_id": "1a1f8da7-2a4f-488d-8e88-cbb9b3ac0954", "role": "black", "accepted_ply": 2, "version": 4, "status": "running"}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/move", "method": "POST", "room_id": "5FCnv7ii9uRQ6HmMt4t9Yw", "status": 200, "elapsed_ms": 8}
+[WebServer] {"room_id": "5FCnv7ii9uRQ6HmMt4t9Yw", "request_id": "d6066c0d-3d17-42aa-acdd-51ebef3f5227", "role": "red", "accepted_ply": 3, "version": 5, "status": "running"}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/move", "method": "POST", "room_id": "5FCnv7ii9uRQ6HmMt4t9Yw", "status": 200, "elapsed_ms": 8}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/public", "method": "GET", "room_id": "5FCnv7ii9uRQ6HmMt4t9Yw", "status": 200, "elapsed_ms": 2}
+  ok 2 [desktop] › tests\arena.spec.ts:94:1 › real HTTP updates, replay preserved, XSS data and reconnect (894ms)
+[WebServer] {"route": "/api/v1/rooms", "method": "POST", "room_id": null, "status": 201, "elapsed_ms": 6}
+[WebServer] {"route": "/room/{room_id}", "method": "GET", "room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "status": 200, "elapsed_ms": 0}
+[WebServer] {"route": "unmatched", "method": "GET", "room_id": null, "status": 200, "elapsed_ms": 1}
+[WebServer] {"route": "unmatched", "method": "GET", "room_id": null, "status": 200, "elapsed_ms": 1}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/join", "method": "POST", "room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "status": 200, "elapsed_ms": 7}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/public", "method": "GET", "room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "status": 200, "elapsed_ms": 7}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/events", "method": "GET", "room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "status": 200, "elapsed_ms": 14}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/public", "method": "GET", "room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "status": 200, "elapsed_ms": 2}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/join", "method": "POST", "room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "status": 200, "elapsed_ms": 7}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/wait", "method": "GET", "room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "status": 200, "elapsed_ms": 320}
+[WebServer] {"room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "request_id": "8cd6eac8-22f6-4d43-a82f-521099ce312f", "role": "red", "accepted_ply": 1, "version": 3, "status": "running"}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/move", "method": "POST", "room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "status": 200, "elapsed_ms": 12}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/wait", "method": "GET", "room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "status": 200, "elapsed_ms": 26}
+[WebServer] {"room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "request_id": "7106f982-b808-4c56-8e94-57dc52912791", "role": "black", "accepted_ply": 2, "version": 4, "status": "running"}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/move", "method": "POST", "room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "status": 200, "elapsed_ms": 26}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/wait", "method": "GET", "room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "status": 200, "elapsed_ms": 38}
+[WebServer] {"room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "request_id": "5bf8170c-3c9d-4944-8e3b-bf3a8fd44a84", "role": "red", "accepted_ply": 3, "version": 5, "status": "running"}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/move", "method": "POST", "room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "status": 200, "elapsed_ms": 14}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/wait", "method": "GET", "room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "status": 200, "elapsed_ms": 27}
+[WebServer] {"room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "request_id": "467f119c-58fb-4638-905d-4c2ab41945c8", "role": "black", "accepted_ply": 4, "version": 6, "status": "running"}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/move", "method": "POST", "room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "status": 200, "elapsed_ms": 14}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/wait", "method": "GET", "room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "status": 200, "elapsed_ms": 26}
+[WebServer] {"room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "request_id": "dcd3b643-bfce-41f0-b53c-774f8af0febe", "role": "red", "accepted_ply": 5, "version": 7, "status": "running"}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/move", "method": "POST", "room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "status": 200, "elapsed_ms": 14}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/wait", "method": "GET", "room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "status": 200, "elapsed_ms": 26}
+[WebServer] {"room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "request_id": "3cebd1bf-5cde-477a-b5de-6f2131623517", "role": "black", "accepted_ply": 6, "version": 8, "status": "running"}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/move", "method": "POST", "room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "status": 200, "elapsed_ms": 16}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/wait", "method": "GET", "room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "status": 200, "elapsed_ms": 26}
+[WebServer] {"room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "request_id": "5ca1580c-6dec-4f29-a87a-cf700e888df9", "role": "red", "accepted_ply": 7, "version": 9, "status": "running"}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/move", "method": "POST", "room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "status": 200, "elapsed_ms": 13}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/wait", "method": "GET", "room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "status": 200, "elapsed_ms": 25}
+[WebServer] {"room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "request_id": "ada5cfe6-8c7d-415f-9f13-731f2ae6cd0a", "role": "black", "accepted_ply": 8, "version": 10, "status": "running"}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/move", "method": "POST", "room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "status": 200, "elapsed_ms": 18}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/wait", "method": "GET", "room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "status": 200, "elapsed_ms": 28}
+[WebServer] {"room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "request_id": "3724dec4-4a26-4ddf-a062-21dcfa33e62e", "role": "red", "accepted_ply": 9, "version": 11, "status": "running"}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/move", "method": "POST", "room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "status": 200, "elapsed_ms": 16}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/wait", "method": "GET", "room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "status": 200, "elapsed_ms": 27}
+[WebServer] {"room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "request_id": "8d2011cf-13f3-40fc-a33f-aa34fe5db2bd", "role": "black", "accepted_ply": 10, "version": 12, "status": "running"}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/move", "method": "POST", "room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "status": 200, "elapsed_ms": 15}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/wait", "method": "GET", "room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "status": 200, "elapsed_ms": 27}
+[WebServer] {"room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "request_id": "43c5cd68-afb6-4109-8e8e-dc3bff628782", "role": "red", "accepted_ply": 11, "version": 13, "status": "running"}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/move", "method": "POST", "room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "status": 200, "elapsed_ms": 20}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/wait", "method": "GET", "room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "status": 200, "elapsed_ms": 32}
+[WebServer] {"room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "request_id": "8c2831bd-89a5-41d9-b556-80c248768890", "role": "black", "accepted_ply": 12, "version": 14, "status": "running"}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/move", "method": "POST", "room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "status": 200, "elapsed_ms": 13}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/wait", "method": "GET", "room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "status": 200, "elapsed_ms": 28}
+[WebServer] {"room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "request_id": "18105bc5-58fd-43a4-ae06-bdcf28832bc5", "role": "red", "accepted_ply": 13, "version": 15, "status": "running"}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/move", "method": "POST", "room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "status": 200, "elapsed_ms": 13}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/wait", "method": "GET", "room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "status": 200, "elapsed_ms": 25}
+[WebServer] {"room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "request_id": "7f442c34-8b35-477d-9cc4-9afaef3fd581", "role": "black", "accepted_ply": 14, "version": 16, "status": "running"}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/move", "method": "POST", "room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "status": 200, "elapsed_ms": 16}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/wait", "method": "GET", "room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "status": 200, "elapsed_ms": 28}
+[WebServer] {"room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "request_id": "f67d1530-764b-4f87-a83d-04537b00b73b", "role": "red", "accepted_ply": 15, "version": 17, "status": "running"}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/move", "method": "POST", "room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "status": 200, "elapsed_ms": 14}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/wait", "method": "GET", "room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "status": 200, "elapsed_ms": 27}
+[WebServer] {"room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "request_id": "209d38b7-c370-410b-a6aa-0c944f9e48d3", "role": "black", "accepted_ply": 16, "version": 18, "status": "running"}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/move", "method": "POST", "room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "status": 200, "elapsed_ms": 13}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/wait", "method": "GET", "room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "status": 200, "elapsed_ms": 26}
+[WebServer] {"room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "request_id": "76f9ca2a-e5e8-4c64-b824-e759fa41187f", "role": "red", "accepted_ply": 17, "version": 19, "status": "running"}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/move", "method": "POST", "room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "status": 200, "elapsed_ms": 21}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/wait", "method": "GET", "room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "status": 200, "elapsed_ms": 33}
+[WebServer] {"room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "request_id": "1fabb411-21f6-423e-aca2-b60b9e15327f", "role": "black", "accepted_ply": 18, "version": 20, "status": "running"}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/move", "method": "POST", "room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "status": 200, "elapsed_ms": 15}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/wait", "method": "GET", "room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "status": 200, "elapsed_ms": 31}
+[WebServer] {"room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "request_id": "32861641-04e3-4935-b813-c53b5ded768a", "role": "red", "accepted_ply": 19, "version": 21, "status": "running"}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/move", "method": "POST", "room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "status": 200, "elapsed_ms": 14}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/wait", "method": "GET", "room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "status": 200, "elapsed_ms": 33}
+[WebServer] {"room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "request_id": "161ff1c1-d37a-4dd1-9f11-af31e6f443da", "role": "black", "accepted_ply": 20, "version": 22, "status": "running"}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/move", "method": "POST", "room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "status": 200, "elapsed_ms": 13}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/wait", "method": "GET", "room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "status": 200, "elapsed_ms": 26}
+[WebServer] {"room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "request_id": "63225d9f-3518-4ddf-811c-5d56de9dcf28", "role": "red", "accepted_ply": 21, "version": 23, "status": "running"}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/move", "method": "POST", "room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "status": 200, "elapsed_ms": 21}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/wait", "method": "GET", "room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "status": 200, "elapsed_ms": 33}
+[WebServer] {"room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "request_id": "a650af18-4117-402e-8457-53ae14fb3b88", "role": "black", "accepted_ply": 22, "version": 24, "status": "running"}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/move", "method": "POST", "room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "status": 200, "elapsed_ms": 13}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/wait", "method": "GET", "room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "status": 200, "elapsed_ms": 25}
+[WebServer] {"room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "request_id": "903ca82e-4bc4-4ba1-9617-38a8b663302e", "role": "red", "accepted_ply": 23, "version": 25, "status": "running"}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/move", "method": "POST", "room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "status": 200, "elapsed_ms": 21}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/wait", "method": "GET", "room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "status": 200, "elapsed_ms": 31}
+[WebServer] {"room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "request_id": "6377b4fb-fbdc-4783-b0c3-8b2c24c0626e", "role": "black", "accepted_ply": 24, "version": 26, "status": "running"}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/move", "method": "POST", "room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "status": 200, "elapsed_ms": 21}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/wait", "method": "GET", "room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "status": 200, "elapsed_ms": 31}
+[WebServer] {"room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "request_id": "3a5a675f-c5f6-4ad8-99a6-fb00b59cfb69", "role": "red", "accepted_ply": 25, "version": 27, "status": "running"}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/move", "method": "POST", "room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "status": 200, "elapsed_ms": 15}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/wait", "method": "GET", "room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "status": 200, "elapsed_ms": 26}
+[WebServer] {"room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "request_id": "f47fda36-e14a-4d47-a771-cdc840da4fbb", "role": "black", "accepted_ply": 26, "version": 28, "status": "running"}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/move", "method": "POST", "room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "status": 200, "elapsed_ms": 21}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/wait", "method": "GET", "room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "status": 200, "elapsed_ms": 33}
+[WebServer] {"room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "request_id": "f279d387-f283-498f-919b-46137bd84820", "role": "red", "accepted_ply": 27, "version": 29, "status": "running"}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/move", "method": "POST", "room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "status": 200, "elapsed_ms": 13}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/wait", "method": "GET", "room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "status": 200, "elapsed_ms": 24}
+[WebServer] {"room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "request_id": "4d46e730-0e41-4f5a-8575-4f44defea166", "role": "black", "accepted_ply": 28, "version": 30, "status": "running"}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/move", "method": "POST", "room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "status": 200, "elapsed_ms": 16}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/wait", "method": "GET", "room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "status": 200, "elapsed_ms": 28}
+[WebServer] {"room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "request_id": "c18845b9-3ddf-4e14-84c3-b39af8f2f537", "role": "red", "accepted_ply": 29, "version": 31, "status": "running"}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/move", "method": "POST", "room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "status": 200, "elapsed_ms": 14}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/wait", "method": "GET", "room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "status": 200, "elapsed_ms": 26}
+[WebServer] {"room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "request_id": "222d1985-cb4d-4e22-b7cf-b8205be6d4ac", "role": "black", "accepted_ply": 30, "version": 32, "status": "running"}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/move", "method": "POST", "room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "status": 200, "elapsed_ms": 17}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/wait", "method": "GET", "room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "status": 200, "elapsed_ms": 27}
+[WebServer] {"room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "request_id": "c9d375c6-ca5c-42ef-a449-b7dcb7ac6836", "role": "red", "accepted_ply": 31, "version": 33, "status": "running"}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/move", "method": "POST", "room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "status": 200, "elapsed_ms": 16}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/wait", "method": "GET", "room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "status": 200, "elapsed_ms": 28}
+[WebServer] {"room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "request_id": "f7c62722-2632-4000-89df-67f99520cc16", "role": "black", "accepted_ply": 32, "version": 34, "status": "running"}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/move", "method": "POST", "room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "status": 200, "elapsed_ms": 15}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/wait", "method": "GET", "room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "status": 200, "elapsed_ms": 42}
+[WebServer] {"room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "request_id": "69b046b8-fe6a-4516-ad63-fd88e6787055", "role": "red", "accepted_ply": 33, "version": 35, "status": "running"}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/move", "method": "POST", "room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "status": 200, "elapsed_ms": 12}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/wait", "method": "GET", "room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "status": 200, "elapsed_ms": 39}
+[WebServer] {"room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "request_id": "324e657d-40d9-491d-87f0-23cb85ac7165", "role": "black", "accepted_ply": 34, "version": 36, "status": "running"}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/move", "method": "POST", "room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "status": 200, "elapsed_ms": 15}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/wait", "method": "GET", "room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "status": 200, "elapsed_ms": 26}
+[WebServer] {"room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "request_id": "20b9fcbc-6297-488e-8ab3-d5fb3fd64e6e", "role": "red", "accepted_ply": 35, "version": 37, "status": "running"}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/move", "method": "POST", "room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "status": 200, "elapsed_ms": 16}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/wait", "method": "GET", "room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "status": 200, "elapsed_ms": 27}
+[WebServer] {"room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "request_id": "42a551f6-048d-4428-985b-3e401b5f2f4e", "role": "black", "accepted_ply": 36, "version": 38, "status": "running"}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/move", "method": "POST", "room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "status": 200, "elapsed_ms": 13}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/wait", "method": "GET", "room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "status": 200, "elapsed_ms": 27}
+[WebServer] {"room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "request_id": "0e459caa-da10-4046-9be2-c6ab93dc7f1d", "role": "red", "accepted_ply": 37, "version": 39, "status": "running"}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/move", "method": "POST", "room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "status": 200, "elapsed_ms": 13}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/wait", "method": "GET", "room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "status": 200, "elapsed_ms": 27}
+[WebServer] {"room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "request_id": "0f5c5a51-0871-40ef-a875-eea786cf4a98", "role": "black", "accepted_ply": 38, "version": 40, "status": "running"}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/move", "method": "POST", "room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "status": 200, "elapsed_ms": 20}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/wait", "method": "GET", "room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "status": 200, "elapsed_ms": 30}
+[WebServer] {"room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "request_id": "dc329be6-8661-43c8-8f85-aed8a739887f", "role": "red", "accepted_ply": 39, "version": 41, "status": "running"}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/move", "method": "POST", "room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "status": 200, "elapsed_ms": 16}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/wait", "method": "GET", "room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "status": 200, "elapsed_ms": 28}
+[WebServer] {"room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "request_id": "8b565da6-f73b-46e1-8c57-357d136d4cf0", "role": "black", "accepted_ply": 40, "version": 42, "status": "finished"}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/move", "method": "POST", "room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "status": 200, "elapsed_ms": 14}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/wait", "method": "GET", "room_id": "GSzBBc9UCVeoKlN4FJ5qJw", "status": 200, "elapsed_ms": 42}
+  ok 3 [desktop] › tests\arena.spec.ts:144:1 › two simulated HTTP clients complete a match with live observer (1.5s)
+[WebServer] {"route": "/api/v1/rooms", "method": "POST", "room_id": null, "status": 201, "elapsed_ms": 7}
+[WebServer] {"route": "/host/{room_id}", "method": "GET", "room_id": "7uZGJGH7bkVJ_7L6jMDMTA", "status": 200, "elapsed_ms": 0}
+[WebServer] {"route": "unmatched", "method": "GET", "room_id": null, "status": 200, "elapsed_ms": 1}
+[WebServer] {"route": "unmatched", "method": "GET", "room_id": null, "status": 200, "elapsed_ms": 1}
+[WebServer] {"room_id": "7uZGJGH7bkVJ_7L6jMDMTA", "error_code": "UNAUTHORIZED", "version": null}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/host", "method": "GET", "room_id": "7uZGJGH7bkVJ_7L6jMDMTA", "status": 401, "elapsed_ms": 2}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/public", "method": "GET", "room_id": "7uZGJGH7bkVJ_7L6jMDMTA", "status": 200, "elapsed_ms": 4}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/events", "method": "GET", "room_id": "7uZGJGH7bkVJ_7L6jMDMTA", "status": 200, "elapsed_ms": 1}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/public", "method": "GET", "room_id": "7uZGJGH7bkVJ_7L6jMDMTA", "status": 200, "elapsed_ms": 2}
+[WebServer] {"route": "/", "method": "GET", "room_id": null, "status": 200, "elapsed_ms": 1}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/public", "method": "GET", "room_id": "7uZGJGH7bkVJ_7L6jMDMTA", "status": 200, "elapsed_ms": 2}
+[WebServer] {"route": "unmatched", "method": "GET", "room_id": null, "status": 200, "elapsed_ms": 1}
+[WebServer] {"route": "unmatched", "method": "GET", "room_id": null, "status": 200, "elapsed_ms": 1}
+[WebServer] {"route": "/api/v1/config", "method": "GET", "room_id": null, "status": 200, "elapsed_ms": 0}
+  ok 4 [desktop] › tests\arena.spec.ts:191:1 › missing host cookie never restores invitations (436ms)
+(node:26416) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:26416) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] {"route": "/", "method": "GET", "room_id": null, "status": 200, "elapsed_ms": 1}
+[WebServer] {"route": "unmatched", "method": "GET", "room_id": null, "status": 200, "elapsed_ms": 1}
+[WebServer] {"route": "unmatched", "method": "GET", "room_id": null, "status": 200, "elapsed_ms": 1}
+[WebServer] {"route": "/api/v1/config", "method": "GET", "room_id": null, "status": 200, "elapsed_ms": 0}
+[WebServer] {"route": "unmatched", "method": "GET", "room_id": null, "status": 404, "elapsed_ms": 0}
+[WebServer] {"route": "/api/v1/rooms", "method": "POST", "room_id": null, "status": 201, "elapsed_ms": 8}
+[WebServer] {"route": "/host/{room_id}", "method": "GET", "room_id": "dPJpMpscgl2_wg1XgCkS_w", "status": 200, "elapsed_ms": 0}
+[WebServer] {"route": "unmatched", "method": "GET", "room_id": null, "status": 200, "elapsed_ms": 1}
+[WebServer] {"route": "unmatched", "method": "GET", "room_id": null, "status": 200, "elapsed_ms": 1}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/public", "method": "GET", "room_id": "dPJpMpscgl2_wg1XgCkS_w", "status": 200, "elapsed_ms": 3}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/host", "method": "GET", "room_id": "dPJpMpscgl2_wg1XgCkS_w", "status": 200, "elapsed_ms": 3}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/events", "method": "GET", "room_id": "dPJpMpscgl2_wg1XgCkS_w", "status": 200, "elapsed_ms": 12}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/public", "method": "GET", "room_id": "dPJpMpscgl2_wg1XgCkS_w", "status": 200, "elapsed_ms": 2}
+[WebServer] {"route": "/host/{room_id}", "method": "GET", "room_id": "dPJpMpscgl2_wg1XgCkS_w", "status": 200, "elapsed_ms": 0}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/public", "method": "GET", "room_id": "dPJpMpscgl2_wg1XgCkS_w", "status": 200, "elapsed_ms": 2}
+[WebServer] {"route": "unmatched", "method": "GET", "room_id": null, "status": 200, "elapsed_ms": 1}
+[WebServer] {"route": "unmatched", "method": "GET", "room_id": null, "status": 200, "elapsed_ms": 1}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/public", "method": "GET", "room_id": "dPJpMpscgl2_wg1XgCkS_w", "status": 200, "elapsed_ms": 3}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/host", "method": "GET", "room_id": "dPJpMpscgl2_wg1XgCkS_w", "status": 200, "elapsed_ms": 3}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/events", "method": "GET", "room_id": "dPJpMpscgl2_wg1XgCkS_w", "status": 200, "elapsed_ms": 3}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/public", "method": "GET", "room_id": "dPJpMpscgl2_wg1XgCkS_w", "status": 200, "elapsed_ms": 5}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/abort", "method": "POST", "room_id": "dPJpMpscgl2_wg1XgCkS_w", "status": 200, "elapsed_ms": 7}
+[WebServer] {"route": "/api/v1/rooms", "method": "POST", "room_id": null, "status": 201, "elapsed_ms": 6}
+[WebServer] {"route": "/host/{room_id}", "method": "GET", "room_id": "zH3yO3HG_3WJxTxNk5wOIA", "status": 200, "elapsed_ms": 1}
+[WebServer] {"route": "unmatched", "method": "GET", "room_id": null, "status": 200, "elapsed_ms": 1}
+[WebServer] {"route": "unmatched", "method": "GET", "room_id": null, "status": 200, "elapsed_ms": 1}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/host", "method": "GET", "room_id": "zH3yO3HG_3WJxTxNk5wOIA", "status": 200, "elapsed_ms": 3}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/events", "method": "GET", "room_id": "zH3yO3HG_3WJxTxNk5wOIA", "status": 200, "elapsed_ms": 3}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/public", "method": "GET", "room_id": "zH3yO3HG_3WJxTxNk5wOIA", "status": 200, "elapsed_ms": 19}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/public", "method": "GET", "room_id": "zH3yO3HG_3WJxTxNk5wOIA", "status": 200, "elapsed_ms": 2}
+  ok 5 [mobile] › tests\arena.spec.ts:45:1 › create, copy private prompts, host restore, abort and new room (1.5s)
+[WebServer] {"route": "/api/v1/rooms", "method": "POST", "room_id": null, "status": 201, "elapsed_ms": 5}
+[WebServer] {"route": "/room/{room_id}", "method": "GET", "room_id": "RTWJUD4I-7N3XciJxyWIlg", "status": 200, "elapsed_ms": 0}
+[WebServer] {"route": "unmatched", "method": "GET", "room_id": null, "status": 200, "elapsed_ms": 1}
+[WebServer] {"route": "unmatched", "method": "GET", "room_id": null, "status": 200, "elapsed_ms": 1}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/public", "method": "GET", "room_id": "RTWJUD4I-7N3XciJxyWIlg", "status": 200, "elapsed_ms": 3}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/events", "method": "GET", "room_id": "RTWJUD4I-7N3XciJxyWIlg", "status": 200, "elapsed_ms": 16}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/public", "method": "GET", "room_id": "RTWJUD4I-7N3XciJxyWIlg", "status": 200, "elapsed_ms": 15}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/join", "method": "POST", "room_id": "RTWJUD4I-7N3XciJxyWIlg", "status": 200, "elapsed_ms": 6}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/join", "method": "POST", "room_id": "RTWJUD4I-7N3XciJxyWIlg", "status": 200, "elapsed_ms": 6}
+[WebServer] {"room_id": "RTWJUD4I-7N3XciJxyWIlg", "request_id": "abdb8a66-faa3-43d1-9b10-a7d92d9d52ef", "role": "red", "accepted_ply": 1, "version": 3, "status": "running"}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/move", "method": "POST", "room_id": "RTWJUD4I-7N3XciJxyWIlg", "status": 200, "elapsed_ms": 8}
+[WebServer] {"room_id": "RTWJUD4I-7N3XciJxyWIlg", "request_id": "350655a0-ae99-461d-bf8f-db0585e8d484", "role": "black", "accepted_ply": 2, "version": 4, "status": "running"}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/move", "method": "POST", "room_id": "RTWJUD4I-7N3XciJxyWIlg", "status": 200, "elapsed_ms": 8}
+[WebServer] {"room_id": "RTWJUD4I-7N3XciJxyWIlg", "request_id": "2242ba3d-ac1c-43e0-a396-df042577dd5b", "role": "red", "accepted_ply": 3, "version": 5, "status": "running"}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/move", "method": "POST", "room_id": "RTWJUD4I-7N3XciJxyWIlg", "status": 200, "elapsed_ms": 8}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/public", "method": "GET", "room_id": "RTWJUD4I-7N3XciJxyWIlg", "status": 200, "elapsed_ms": 2}
+  ok 6 [mobile] › tests\arena.spec.ts:94:1 › real HTTP updates, replay preserved, XSS data and reconnect (1.1s)
+[WebServer] {"route": "/api/v1/rooms", "method": "POST", "room_id": null, "status": 201, "elapsed_ms": 6}
+[WebServer] {"route": "/room/{room_id}", "method": "GET", "room_id": "T16RpFN5WIHjfDsFxqeGNA", "status": 200, "elapsed_ms": 0}
+[WebServer] {"route": "unmatched", "method": "GET", "room_id": null, "status": 200, "elapsed_ms": 1}
+[WebServer] {"route": "unmatched", "method": "GET", "room_id": null, "status": 200, "elapsed_ms": 1}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/join", "method": "POST", "room_id": "T16RpFN5WIHjfDsFxqeGNA", "status": 200, "elapsed_ms": 7}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/events", "method": "GET", "room_id": "T16RpFN5WIHjfDsFxqeGNA", "status": 200, "elapsed_ms": 7}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/public", "method": "GET", "room_id": "T16RpFN5WIHjfDsFxqeGNA", "status": 200, "elapsed_ms": 22}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/public", "method": "GET", "room_id": "T16RpFN5WIHjfDsFxqeGNA", "status": 200, "elapsed_ms": 2}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/join", "method": "POST", "room_id": "T16RpFN5WIHjfDsFxqeGNA", "status": 200, "elapsed_ms": 6}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/wait", "method": "GET", "room_id": "T16RpFN5WIHjfDsFxqeGNA", "status": 200, "elapsed_ms": 323}
+[WebServer] {"room_id": "T16RpFN5WIHjfDsFxqeGNA", "request_id": "26b35a83-0445-429f-a526-4aefd5c4933a", "role": "red", "accepted_ply": 1, "version": 3, "status": "running"}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/move", "method": "POST", "room_id": "T16RpFN5WIHjfDsFxqeGNA", "status": 200, "elapsed_ms": 12}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/wait", "method": "GET", "room_id": "T16RpFN5WIHjfDsFxqeGNA", "status": 200, "elapsed_ms": 33}
+[WebServer] {"room_id": "T16RpFN5WIHjfDsFxqeGNA", "request_id": "8a0696d8-a3c7-4e2f-8656-e6bc8f0210d8", "role": "black", "accepted_ply": 2, "version": 4, "status": "running"}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/move", "method": "POST", "room_id": "T16RpFN5WIHjfDsFxqeGNA", "status": 200, "elapsed_ms": 16}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/wait", "method": "GET", "room_id": "T16RpFN5WIHjfDsFxqeGNA", "status": 200, "elapsed_ms": 27}
+[WebServer] {"room_id": "T16RpFN5WIHjfDsFxqeGNA", "request_id": "733716fa-d0a8-4a5e-b2f6-d8961414587b", "role": "red", "accepted_ply": 3, "version": 5, "status": "running"}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/move", "method": "POST", "room_id": "T16RpFN5WIHjfDsFxqeGNA", "status": 200, "elapsed_ms": 14}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/wait", "method": "GET", "room_id": "T16RpFN5WIHjfDsFxqeGNA", "status": 200, "elapsed_ms": 27}
+[WebServer] {"room_id": "T16RpFN5WIHjfDsFxqeGNA", "request_id": "be5a71e7-cbe4-47ff-9c0c-8aa2acbaf08d", "role": "black", "accepted_ply": 4, "version": 6, "status": "running"}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/move", "method": "POST", "room_id": "T16RpFN5WIHjfDsFxqeGNA", "status": 200, "elapsed_ms": 17}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/wait", "method": "GET", "room_id": "T16RpFN5WIHjfDsFxqeGNA", "status": 200, "elapsed_ms": 27}
+[WebServer] {"room_id": "T16RpFN5WIHjfDsFxqeGNA", "request_id": "b77f6be2-51ca-4a4a-a536-c0320f8bceec", "role": "red", "accepted_ply": 5, "version": 7, "status": "running"}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/move", "method": "POST", "room_id": "T16RpFN5WIHjfDsFxqeGNA", "status": 200, "elapsed_ms": 18}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/wait", "method": "GET", "room_id": "T16RpFN5WIHjfDsFxqeGNA", "status": 200, "elapsed_ms": 30}
+[WebServer] {"room_id": "T16RpFN5WIHjfDsFxqeGNA", "request_id": "c7a7f7ce-ff74-4398-ab8d-dc62efd59e0b", "role": "black", "accepted_ply": 6, "version": 8, "status": "running"}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/move", "method": "POST", "room_id": "T16RpFN5WIHjfDsFxqeGNA", "status": 200, "elapsed_ms": 13}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/wait", "method": "GET", "room_id": "T16RpFN5WIHjfDsFxqeGNA", "status": 200, "elapsed_ms": 25}
+[WebServer] {"room_id": "T16RpFN5WIHjfDsFxqeGNA", "request_id": "805546a1-403b-40da-ae7d-d4173b6c1191", "role": "red", "accepted_ply": 7, "version": 9, "status": "running"}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/move", "method": "POST", "room_id": "T16RpFN5WIHjfDsFxqeGNA", "status": 200, "elapsed_ms": 16}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/wait", "method": "GET", "room_id": "T16RpFN5WIHjfDsFxqeGNA", "status": 200, "elapsed_ms": 28}
+[WebServer] {"room_id": "T16RpFN5WIHjfDsFxqeGNA", "request_id": "2ed5c274-4628-4188-a5ad-b88891351c51", "role": "black", "accepted_ply": 8, "version": 10, "status": "running"}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/move", "method": "POST", "room_id": "T16RpFN5WIHjfDsFxqeGNA", "status": 200, "elapsed_ms": 14}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/wait", "method": "GET", "room_id": "T16RpFN5WIHjfDsFxqeGNA", "status": 200, "elapsed_ms": 25}
+[WebServer] {"room_id": "T16RpFN5WIHjfDsFxqeGNA", "request_id": "0e2ef0be-7cb0-49e8-8c32-2ea3668f1405", "role": "red", "accepted_ply": 9, "version": 11, "status": "running"}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/move", "method": "POST", "room_id": "T16RpFN5WIHjfDsFxqeGNA", "status": 200, "elapsed_ms": 17}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/wait", "method": "GET", "room_id": "T16RpFN5WIHjfDsFxqeGNA", "status": 200, "elapsed_ms": 27}
+[WebServer] {"room_id": "T16RpFN5WIHjfDsFxqeGNA", "request_id": "8dc7e1a2-2842-4d89-9955-cf354de928e6", "role": "black", "accepted_ply": 10, "version": 12, "status": "running"}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/move", "method": "POST", "room_id": "T16RpFN5WIHjfDsFxqeGNA", "status": 200, "elapsed_ms": 16}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/wait", "method": "GET", "room_id": "T16RpFN5WIHjfDsFxqeGNA", "status": 200, "elapsed_ms": 44}
+[WebServer] {"room_id": "T16RpFN5WIHjfDsFxqeGNA", "request_id": "6b029122-8d23-456c-82c8-ec6bd37d5df2", "role": "red", "accepted_ply": 11, "version": 13, "status": "running"}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/move", "method": "POST", "room_id": "T16RpFN5WIHjfDsFxqeGNA", "status": 200, "elapsed_ms": 12}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/wait", "method": "GET", "room_id": "T16RpFN5WIHjfDsFxqeGNA", "status": 200, "elapsed_ms": 41}
+[WebServer] {"room_id": "T16RpFN5WIHjfDsFxqeGNA", "request_id": "9e6649d4-88b0-41a6-96ae-b301c8d8b21d", "role": "black", "accepted_ply": 12, "version": 14, "status": "running"}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/move", "method": "POST", "room_id": "T16RpFN5WIHjfDsFxqeGNA", "status": 200, "elapsed_ms": 16}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/wait", "method": "GET", "room_id": "T16RpFN5WIHjfDsFxqeGNA", "status": 200, "elapsed_ms": 28}
+[WebServer] {"room_id": "T16RpFN5WIHjfDsFxqeGNA", "request_id": "5c926b9d-7666-4506-b278-2e0a23de389f", "role": "red", "accepted_ply": 13, "version": 15, "status": "running"}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/move", "method": "POST", "room_id": "T16RpFN5WIHjfDsFxqeGNA", "status": 200, "elapsed_ms": 14}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/wait", "method": "GET", "room_id": "T16RpFN5WIHjfDsFxqeGNA", "status": 200, "elapsed_ms": 38}
+[WebServer] {"room_id": "T16RpFN5WIHjfDsFxqeGNA", "request_id": "499c3e71-cc38-430f-835f-5d1320ccdcfc", "role": "black", "accepted_ply": 14, "version": 16, "status": "running"}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/move", "method": "POST", "room_id": "T16RpFN5WIHjfDsFxqeGNA", "status": 200, "elapsed_ms": 13}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/wait", "method": "GET", "room_id": "T16RpFN5WIHjfDsFxqeGNA", "status": 200, "elapsed_ms": 36}
+[WebServer] {"room_id": "T16RpFN5WIHjfDsFxqeGNA", "request_id": "3dfc7383-a851-4b12-a91e-4e6b1113239e", "role": "red", "accepted_ply": 15, "version": 17, "status": "running"}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/move", "method": "POST", "room_id": "T16RpFN5WIHjfDsFxqeGNA", "status": 200, "elapsed_ms": 16}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/wait", "method": "GET", "room_id": "T16RpFN5WIHjfDsFxqeGNA", "status": 200, "elapsed_ms": 28}
+[WebServer] {"room_id": "T16RpFN5WIHjfDsFxqeGNA", "request_id": "ec84c449-3ff5-4a8f-bfbd-67e63a83ada4", "role": "black", "accepted_ply": 16, "version": 18, "status": "running"}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/move", "method": "POST", "room_id": "T16RpFN5WIHjfDsFxqeGNA", "status": 200, "elapsed_ms": 13}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/wait", "method": "GET", "room_id": "T16RpFN5WIHjfDsFxqeGNA", "status": 200, "elapsed_ms": 26}
+[WebServer] {"room_id": "T16RpFN5WIHjfDsFxqeGNA", "request_id": "6d9b1e71-c2f7-4fdb-87d9-934075c3ec93", "role": "red", "accepted_ply": 17, "version": 19, "status": "running"}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/move", "method": "POST", "room_id": "T16RpFN5WIHjfDsFxqeGNA", "status": 200, "elapsed_ms": 17}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/wait", "method": "GET", "room_id": "T16RpFN5WIHjfDsFxqeGNA", "status": 200, "elapsed_ms": 46}
+[WebServer] {"room_id": "T16RpFN5WIHjfDsFxqeGNA", "request_id": "c472c67b-c76a-4004-b469-5b0c0341853a", "role": "black", "accepted_ply": 18, "version": 20, "status": "running"}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/move", "method": "POST", "room_id": "T16RpFN5WIHjfDsFxqeGNA", "status": 200, "elapsed_ms": 14}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/wait", "method": "GET", "room_id": "T16RpFN5WIHjfDsFxqeGNA", "status": 200, "elapsed_ms": 45}
+[WebServer] {"room_id": "T16RpFN5WIHjfDsFxqeGNA", "request_id": "90d655c4-a246-4340-b63c-abc78a953e8a", "role": "red", "accepted_ply": 19, "version": 21, "status": "running"}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/move", "method": "POST", "room_id": "T16RpFN5WIHjfDsFxqeGNA", "status": 200, "elapsed_ms": 13}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/wait", "method": "GET", "room_id": "T16RpFN5WIHjfDsFxqeGNA", "status": 200, "elapsed_ms": 27}
+[WebServer] {"room_id": "T16RpFN5WIHjfDsFxqeGNA", "request_id": "59d79a74-ccca-41bb-8353-38d1a6fae20a", "role": "black", "accepted_ply": 20, "version": 22, "status": "running"}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/move", "method": "POST", "room_id": "T16RpFN5WIHjfDsFxqeGNA", "status": 200, "elapsed_ms": 13}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/wait", "method": "GET", "room_id": "T16RpFN5WIHjfDsFxqeGNA", "status": 200, "elapsed_ms": 25}
+[WebServer] {"room_id": "T16RpFN5WIHjfDsFxqeGNA", "request_id": "8379e08c-abb4-4398-bf3c-9862c5be98a1", "role": "red", "accepted_ply": 21, "version": 23, "status": "running"}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/move", "method": "POST", "room_id": "T16RpFN5WIHjfDsFxqeGNA", "status": 200, "elapsed_ms": 20}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/wait", "method": "GET", "room_id": "T16RpFN5WIHjfDsFxqeGNA", "status": 200, "elapsed_ms": 30}
+[WebServer] {"room_id": "T16RpFN5WIHjfDsFxqeGNA", "request_id": "1896df99-5d73-4e26-94d6-c545247d1d47", "role": "black", "accepted_ply": 22, "version": 24, "status": "running"}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/move", "method": "POST", "room_id": "T16RpFN5WIHjfDsFxqeGNA", "status": 200, "elapsed_ms": 20}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/wait", "method": "GET", "room_id": "T16RpFN5WIHjfDsFxqeGNA", "status": 200, "elapsed_ms": 31}
+[WebServer] {"room_id": "T16RpFN5WIHjfDsFxqeGNA", "request_id": "a8c0d688-7828-4c14-aeae-162a5e2e0416", "role": "red", "accepted_ply": 23, "version": 25, "status": "running"}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/move", "method": "POST", "room_id": "T16RpFN5WIHjfDsFxqeGNA", "status": 200, "elapsed_ms": 13}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/wait", "method": "GET", "room_id": "T16RpFN5WIHjfDsFxqeGNA", "status": 200, "elapsed_ms": 25}
+[WebServer] {"room_id": "T16RpFN5WIHjfDsFxqeGNA", "request_id": "89412361-26a2-45c9-9993-75a9ac858737", "role": "black", "accepted_ply": 24, "version": 26, "status": "running"}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/move", "method": "POST", "room_id": "T16RpFN5WIHjfDsFxqeGNA", "status": 200, "elapsed_ms": 16}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/wait", "method": "GET", "room_id": "T16RpFN5WIHjfDsFxqeGNA", "status": 200, "elapsed_ms": 26}
+[WebServer] {"room_id": "T16RpFN5WIHjfDsFxqeGNA", "request_id": "ce4260ea-2bd1-4dd9-a665-44d9791cb03c", "role": "red", "accepted_ply": 25, "version": 27, "status": "running"}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/move", "method": "POST", "room_id": "T16RpFN5WIHjfDsFxqeGNA", "status": 200, "elapsed_ms": 16}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/wait", "method": "GET", "room_id": "T16RpFN5WIHjfDsFxqeGNA", "status": 200, "elapsed_ms": 27}
+[WebServer] {"room_id": "T16RpFN5WIHjfDsFxqeGNA", "request_id": "2af3e5c4-cee4-4f92-9d12-5fa66cd7e10f", "role": "black", "accepted_ply": 26, "version": 28, "status": "running"}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/move", "method": "POST", "room_id": "T16RpFN5WIHjfDsFxqeGNA", "status": 200, "elapsed_ms": 20}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/wait", "method": "GET", "room_id": "T16RpFN5WIHjfDsFxqeGNA", "status": 200, "elapsed_ms": 30}
+[WebServer] {"room_id": "T16RpFN5WIHjfDsFxqeGNA", "request_id": "a8126140-c0c3-470d-9c2b-0f1ef949730d", "role": "red", "accepted_ply": 27, "version": 29, "status": "running"}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/move", "method": "POST", "room_id": "T16RpFN5WIHjfDsFxqeGNA", "status": 200, "elapsed_ms": 18}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/wait", "method": "GET", "room_id": "T16RpFN5WIHjfDsFxqeGNA", "status": 200, "elapsed_ms": 36}
+[WebServer] {"room_id": "T16RpFN5WIHjfDsFxqeGNA", "request_id": "12856a85-93c5-4eb7-8e3b-75d1dea444db", "role": "black", "accepted_ply": 28, "version": 30, "status": "running"}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/move", "method": "POST", "room_id": "T16RpFN5WIHjfDsFxqeGNA", "status": 200, "elapsed_ms": 14}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/wait", "method": "GET", "room_id": "T16RpFN5WIHjfDsFxqeGNA", "status": 200, "elapsed_ms": 34}
+[WebServer] {"room_id": "T16RpFN5WIHjfDsFxqeGNA", "request_id": "de9fd1cb-1df4-4c82-b6f0-78dd06bc7921", "role": "red", "accepted_ply": 29, "version": 31, "status": "running"}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/move", "method": "POST", "room_id": "T16RpFN5WIHjfDsFxqeGNA", "status": 200, "elapsed_ms": 14}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/wait", "method": "GET", "room_id": "T16RpFN5WIHjfDsFxqeGNA", "status": 200, "elapsed_ms": 26}
+[WebServer] {"room_id": "T16RpFN5WIHjfDsFxqeGNA", "request_id": "018ae577-ac42-4b26-b672-e1a056566acd", "role": "black", "accepted_ply": 30, "version": 32, "status": "running"}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/move", "method": "POST", "room_id": "T16RpFN5WIHjfDsFxqeGNA", "status": 200, "elapsed_ms": 15}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/wait", "method": "GET", "room_id": "T16RpFN5WIHjfDsFxqeGNA", "status": 200, "elapsed_ms": 25}
+[WebServer] {"room_id": "T16RpFN5WIHjfDsFxqeGNA", "request_id": "712e606b-5e3e-41ab-9081-0dae4e2ba96d", "role": "red", "accepted_ply": 31, "version": 33, "status": "running"}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/move", "method": "POST", "room_id": "T16RpFN5WIHjfDsFxqeGNA", "status": 200, "elapsed_ms": 13}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/wait", "method": "GET", "room_id": "T16RpFN5WIHjfDsFxqeGNA", "status": 200, "elapsed_ms": 27}
+[WebServer] {"room_id": "T16RpFN5WIHjfDsFxqeGNA", "request_id": "1f345da2-01f1-4c93-ac47-4d2a59c44bbc", "role": "black", "accepted_ply": 32, "version": 34, "status": "running"}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/move", "method": "POST", "room_id": "T16RpFN5WIHjfDsFxqeGNA", "status": 200, "elapsed_ms": 13}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/wait", "method": "GET", "room_id": "T16RpFN5WIHjfDsFxqeGNA", "status": 200, "elapsed_ms": 25}
+[WebServer] {"room_id": "T16RpFN5WIHjfDsFxqeGNA", "request_id": "ea060675-9763-4aad-be72-77fa607fe7b8", "role": "red", "accepted_ply": 33, "version": 35, "status": "running"}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/move", "method": "POST", "room_id": "T16RpFN5WIHjfDsFxqeGNA", "status": 200, "elapsed_ms": 16}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/wait", "method": "GET", "room_id": "T16RpFN5WIHjfDsFxqeGNA", "status": 200, "elapsed_ms": 44}
+[WebServer] {"room_id": "T16RpFN5WIHjfDsFxqeGNA", "request_id": "fe7ccc8f-1673-44d7-9f7c-a7e47d134cd2", "role": "black", "accepted_ply": 34, "version": 36, "status": "running"}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/move", "method": "POST", "room_id": "T16RpFN5WIHjfDsFxqeGNA", "status": 200, "elapsed_ms": 13}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/wait", "method": "GET", "room_id": "T16RpFN5WIHjfDsFxqeGNA", "status": 200, "elapsed_ms": 42}
+[WebServer] {"room_id": "T16RpFN5WIHjfDsFxqeGNA", "request_id": "f839b9fd-15fb-4b76-adef-07f6f81cfba1", "role": "red", "accepted_ply": 35, "version": 37, "status": "running"}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/move", "method": "POST", "room_id": "T16RpFN5WIHjfDsFxqeGNA", "status": 200, "elapsed_ms": 20}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/wait", "method": "GET", "room_id": "T16RpFN5WIHjfDsFxqeGNA", "status": 200, "elapsed_ms": 31}
+[WebServer] {"room_id": "T16RpFN5WIHjfDsFxqeGNA", "request_id": "b55dc95a-190a-45aa-8735-435816d0e260", "role": "black", "accepted_ply": 36, "version": 38, "status": "running"}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/move", "method": "POST", "room_id": "T16RpFN5WIHjfDsFxqeGNA", "status": 200, "elapsed_ms": 20}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/wait", "method": "GET", "room_id": "T16RpFN5WIHjfDsFxqeGNA", "status": 200, "elapsed_ms": 32}
+[WebServer] {"room_id": "T16RpFN5WIHjfDsFxqeGNA", "request_id": "07217b20-1b4e-4797-9800-73ee410ff478", "role": "red", "accepted_ply": 37, "version": 39, "status": "running"}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/move", "method": "POST", "room_id": "T16RpFN5WIHjfDsFxqeGNA", "status": 200, "elapsed_ms": 13}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/wait", "method": "GET", "room_id": "T16RpFN5WIHjfDsFxqeGNA", "status": 200, "elapsed_ms": 27}
+[WebServer] {"room_id": "T16RpFN5WIHjfDsFxqeGNA", "request_id": "57c4df00-de40-4fba-8a25-243958832705", "role": "black", "accepted_ply": 38, "version": 40, "status": "running"}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/move", "method": "POST", "room_id": "T16RpFN5WIHjfDsFxqeGNA", "status": 200, "elapsed_ms": 14}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/wait", "method": "GET", "room_id": "T16RpFN5WIHjfDsFxqeGNA", "status": 200, "elapsed_ms": 25}
+[WebServer] {"room_id": "T16RpFN5WIHjfDsFxqeGNA", "request_id": "8e7523fa-dec6-4f18-bffc-b03ec51c3de9", "role": "red", "accepted_ply": 39, "version": 41, "status": "running"}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/move", "method": "POST", "room_id": "T16RpFN5WIHjfDsFxqeGNA", "status": 200, "elapsed_ms": 16}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/wait", "method": "GET", "room_id": "T16RpFN5WIHjfDsFxqeGNA", "status": 200, "elapsed_ms": 28}
+[WebServer] {"room_id": "T16RpFN5WIHjfDsFxqeGNA", "request_id": "9924044f-ef7b-4b13-9fcd-323df98b3a95", "role": "black", "accepted_ply": 40, "version": 42, "status": "finished"}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/move", "method": "POST", "room_id": "T16RpFN5WIHjfDsFxqeGNA", "status": 200, "elapsed_ms": 13}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/wait", "method": "GET", "room_id": "T16RpFN5WIHjfDsFxqeGNA", "status": 200, "elapsed_ms": 26}
+  ok 7 [mobile] › tests\arena.spec.ts:144:1 › two simulated HTTP clients complete a match with live observer (1.6s)
+[WebServer] {"route": "/api/v1/rooms", "method": "POST", "room_id": null, "status": 201, "elapsed_ms": 6}
+[WebServer] {"route": "/host/{room_id}", "method": "GET", "room_id": "TqrqBiFoBw9rI_vVI356TA", "status": 200, "elapsed_ms": 0}
+[WebServer] {"route": "unmatched", "method": "GET", "room_id": null, "status": 200, "elapsed_ms": 1}
+[WebServer] {"route": "unmatched", "method": "GET", "room_id": null, "status": 200, "elapsed_ms": 1}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/public", "method": "GET", "room_id": "TqrqBiFoBw9rI_vVI356TA", "status": 200, "elapsed_ms": 2}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/events", "method": "GET", "room_id": "TqrqBiFoBw9rI_vVI356TA", "status": 200, "elapsed_ms": 6}
+[WebServer] {"room_id": "TqrqBiFoBw9rI_vVI356TA", "error_code": "UNAUTHORIZED", "version": null}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/host", "method": "GET", "room_id": "TqrqBiFoBw9rI_vVI356TA", "status": 401, "elapsed_ms": 14}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/public", "method": "GET", "room_id": "TqrqBiFoBw9rI_vVI356TA", "status": 200, "elapsed_ms": 2}
+[WebServer] {"route": "/", "method": "GET", "room_id": null, "status": 200, "elapsed_ms": 1}
+[WebServer] {"route": "/api/v1/rooms/{room_id}/public", "method": "GET", "room_id": "TqrqBiFoBw9rI_vVI356TA", "status": 200, "elapsed_ms": 2}
+[WebServer] {"route": "unmatched", "method": "GET", "room_id": null, "status": 200, "elapsed_ms": 1}
+[WebServer] {"route": "unmatched", "method": "GET", "room_id": null, "status": 200, "elapsed_ms": 1}
+[WebServer] {"route": "/api/v1/config", "method": "GET", "room_id": null, "status": 200, "elapsed_ms": 0}
+  ok 8 [mobile] › tests\arena.spec.ts:191:1 › missing host cookie never restores invitations (875ms)
+
+  8 passed (12.3s)
